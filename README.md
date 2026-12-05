@@ -156,13 +156,6 @@ src/
 
 A section's background is set by the `theme-dark` or `theme-light` class together with a matching `data-theme` attribute, which the header reads to switch its own colour.
 
-## Before going live
-
-- **Contact address.** `partnerships@laserplasmaaccelerator.example` is a placeholder and will not receive mail.
-- **Contact form.** It opens the visitor's email app through a `mailto:` link. There is no backend, so nothing is stored or sent by the site itself.
-- **Scientific copy.** The physics and radiation-chemistry statements are general and carry no citations. Have them reviewed by the technical team, and add references, before publishing.
-- **Claims.** Keep "under investigation" wording on any capability that has not been experimentally validated with an LPA beam.
-
 ## Design references
 
 The visual direction draws on five references supplied for the project, reinterpreted for the subject rather than copied:
